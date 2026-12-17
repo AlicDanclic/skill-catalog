@@ -1,0 +1,35 @@
+{
+  "name": "pi-skill-catalog",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Catalog, install, import, update, disable and preview skills for Pi, with managed markers and a multi-select browser.",
+  "keywords": [
+    "pi",
+    "pi-package",
+    "skills",
+    "catalog"
+  ],
+  "pi": {
+    "extensions": [
+      "index.ts"
+    ]
+  },
+  "scripts": {
+    "test": "bash tests/run.sh all",
+    "test:offline": "bash tests/run.sh offline",
+    "typecheck": "node tests/typecheck.mjs"
+  },
+  "engines": {
+    "node": ">=22.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlicDanclic/skill-catalog.git"
+  },
+  "homepage": "https://github.com/AlicDanclic/skill-catalog#readme",
+  "bugs": {
+    "url": "https://github.com/AlicDanclic/skill-catalog/issues"
+  }
+}
